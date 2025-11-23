@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Light — Advanced Notes for Classes 6–10</title>
+  <style>
+    :root{--bg:#fafcff;--card:#ffffff;--accent:#1e90ff;--muted:#555}
+    body{font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial; margin:0; background:linear-gradient(180deg,#f7fbff, #eef6ff); color:#111}
+    header{background:var(--accent); color:white; padding:28px 20px; box-shadow:0 4px 18px rgba(30,144,255,0.12)}
+    .container{max-width:980px; margin:28px auto; padding:0 18px}
+    h1{margin:0; font-size:28px}
+    .meta{margin-top:6px; font-size:13px; opacity:.95}
+    nav{margin:18px 0;}
+    nav a{display:inline-block; margin-right:12px; color:var(--accent); text-decoration:none}
+    .card{background:var(--card); border-radius:12px; padding:18px; box-shadow:0 6px 18px rgba(20,20,60,0.06); margin-bottom:16px}
+    h2{color:var(--accent)}
+    pre{background:#f4f9ff; padding:12px; border-radius:8px; overflow:auto}
+    .toc ul{columns:2; padding-left:18px}
+    .example{border-left:4px solid #e6f3ff; padding:12px; background:#fcfeff}
+    .exercise{background:#fff7f0; border-left:4px solid #ffd1a8; padding:12px}
+    table{width:100%; border-collapse:collapse}
+    table th, table td{border:1px solid #eee; padding:8px; text-align:left}
+    footer{padding:18px; text-align:center; color:var(--muted); font-size:13px}
+    code{background:#eef6ff; padding:2px 6px; border-radius:4px}
+    .diagram{display:flex; gap:10px; flex-wrap:wrap}
+    .svgwrap{flex:1 1 320px; min-width:260px}
+    .btn{display:inline-block; padding:8px 12px; background:var(--accent); color:white; border-radius:8px; text-decoration:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Light — Advanced Notes for Classes 6–10</h1>
+      <div class="meta">Comprehensive theory, diagrams, worked examples and exercises — suitable for students preparing for middle & high school competitive exams</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card toc">
+      <h2>Contents (click to jump)</h2>
+      <ul>
+        <li><a href="#what-is-light">What is light? — Nature and properties</a></li>
+        <li><a href="#behaviour">Behaviour of light — Reflection & Refraction</a></li>
+        <li><a href="#mirrors">Plane and Spherical Mirrors</a></li>
+        <li><a href="#lenses">Lenses and Lens Formula</a></li>
+        <li><a href="#dispersion">Dispersion and Colours</a></li>
+        <li><a href="#wave-particle">Wave and Particle Models</a></li>
+        <li><a href="#optical-instruments">Optical Instruments</a></li>
+        <li><a href="#human-eye">Human Eye and Vision</a></li>
+        <li><a href="#advanced-problems">Advanced Problems & Worked Examples</a></li>
+        <li><a href="#experiments">Simple Experiments & Projects</a></li>
+        <li><a href="#exercises">Exercises & Answers (self-test)</a></li>
+      </ul>
+    </section>
+
+    <section id="what-is-light" class="card">
+      <h2>What is light? — Nature and basic properties</h2>
+      <p>Light is a form of energy that enables us to see objects. It travels in straight lines in a uniform medium and can be produced by luminous sources (the Sun, bulbs) or by luminous processes (chemical reactions, LEDs).</p>
+      <h3>Key properties</h3>
+      <ul>
+        <li><strong>Rectilinear propagation:</strong> light travels in straight lines. This explains shadows and sharp edges of shadows.</li>
+        <li><strong>Reflection:</strong> light bounces off surfaces following well-defined rules.</li>
+        <li><strong>Refraction:</strong> bending of light when it passes through different media (air, glass, water).</li>
+        <li><strong>Dispersion:</strong> splitting of white light into constituent colours by a prism.</li>
+        <li><strong>Polarisation (advanced):</strong> restriction of the oscillation direction of transverse light waves.</li>
+      </ul>
+      <p class="example"><strong>Example:</strong> Why does a shadow form? Because opaque objects block rectilinear rays from a source, creating a region of reduced illumination behind the object.</p>
+    </section>
+
+    <section id="behaviour" class="card">
+      <h2>Behaviour of light — Reflection & Refraction</h2>
+      <h3>Reflection</h3>
+      <p>When light falls on a smooth surface (mirror), it reflects such that the <em>angle of incidence</em> equals the <em>angle of reflection</em>. These angles are measured from the normal (a line perpendicular to the surface).</p>
+      <p><strong>Laws of reflection:</strong></p>
+      <ol>
+        <li>The incident ray, the reflected ray and the normal at the point of incidence all lie in the same plane.</li>
+        <li>Angle of incidence = angle of reflection.</li>
+      </ol>
+
+      <h3>Refraction</h3>
+      <p>When light passes from one transparent medium to another, its direction changes. This is called refraction.</p>
+      <p><strong>Snell's law:</strong> <code>n1 sin θ1 = n2 sin θ2</code>, where <code>n</code> is refractive index. For the same pair of media, the ratio <code>sin θ1 / sin θ2</code> is constant.</p>
+      <p><strong>Refractive index:</strong> <code>n = c / v</code>, where <code>c</code> is speed of light in vacuum and <code>v</code> is speed in the medium.</p>
+
+      <div class="diagram">
+        <div class="svgwrap card">
+          <h4>Ray diagram — refraction at a plane surface</h4>
+          <svg width="100%" viewBox="0 0 520 180" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="520" height="180" fill="#f7fbff"/>
+            <line x1="260" y1="0" x2="260" y2="180" stroke="#ddd" stroke-dasharray="4"/>
+            <line x1="40" y1="140" x2="260" y2="60" stroke="#1e90ff" stroke-width="2"/>
+            <line x1="260" y1="60" x2="480" y2="80" stroke="#1e90ff" stroke-width="2"/>
+            <line x1="260" y1="60" x2="340" y2="0" stroke="#ff7b7b" stroke-width="1" opacity="0.6"/>
+            <circle cx="260" cy="60" r="3" fill="#111"/>
+            <text x="24" y="150" font-size="12" fill="#333">Incident ray</text>
+            <text x="270" y="30" font-size="12" fill="#333">Refracted ray</text>
+            <text x="268" y="88" font-size="12" fill="#333">Normal</text>
+          </svg>
+        </div>
+
+        <div class="svgwrap card">
+          <h4>Refraction — critical angle & total internal reflection</h4>
+          <svg width="100%" viewBox="0 0 520 180" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="520" height="180" fill="#fffaf6"/>
+            <line x1="0" y1="120" x2="520" y2="120" stroke="#ddd"/>
+            <line x1="260" y1="120" x2="260" y2="40" stroke="#444" stroke-dasharray="4"/>
+            <path d="M260 120 L200 60" stroke="#1e90ff" stroke-width="2"/>
+            <path d="M260 120 L340 120" stroke="#1e90ff" stroke-width="2" stroke-dasharray="6"/>
+            <text x="150" y="55" font-size="12">Incident in denser medium</text>
+            <text x="350" y="130" font-size="12">Emergent (total internal reflection if angle&gt;θc)</text>
+          </svg>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="mirrors" class="card">
+      <h2>Mirrors — Plane and Spherical</h2>
+      <h3>Plane mirror</h3>
+      <p>Image in a plane mirror is virtual, upright and of same size as object. Distance of image from mirror = distance of object from mirror.</p>
+
+      <h3>Spherical mirrors</h3>
+      <p>Spherical mirrors are of two kinds: concave (converging) and convex (diverging). Important terms:</p>
+      <ul>
+        <li><strong>Pole (P)</strong> — center of mirror surface.</li>
+        <li><strong>Center of curvature (C)</strong> — center of the sphere from which the mirror segment is taken.</li>
+        <li><strong>Radius of curvature (R)</strong> — distance PC.</li>
+        <li><strong>Focal length (f)</strong> — distance of focal point from pole. For spherical mirror, <code>f = R/2</code> (paraxial approximation).</li>
+      </ul>
+      <p><strong>Mirror formula:</strong> <code>1/f = 1/v + 1/u</code> where <code>u</code> = object distance (negative if object in front of mirror in sign convention), <code>v</code> = image distance. (Follow the sign convention used in your syllabus)</p>
+
+      <div class="example">
+        <strong>Worked example — concave mirror:</strong>
+        <p>An object is placed 30 cm from a concave mirror of focal length 10 cm. Where is the image formed? Use mirror formula.</p>
+        <p><em>Solution:</em> <code>1/f = 1/v + 1/u</code> → <code>1/10 = 1/v + 1/(-30)</code> → <code>1/v = 1/10 + 1/30 = (3+1)/30 = 4/30</code> → <code>v = 30/4 = 7.5 cm</code>. Image is real and in front of mirror at 7.5 cm (use sign convention carefully).</p>
+      </div>
+    </section>
+
+    <section id="lenses" class="card">
+      <h2>Lenses and Lens Formula</h2>
+      <p>Lenses refract light to form images. Convex lens (converging) and concave lens (diverging) are the two types.</p>
+      <p><strong>Thin lens formula:</strong> <code>1/f = 1/v - 1/u</code> (signs depend on convention). Magnification <code>m = h_i / h_o = v / u</code> (image height / object height).</p>
+
+      <h3>Power of lens</h3>
+      <p>Power P (in dioptres) = <code>1/f(m)</code>. A lens with focal length 0.5 m has power +2 D.</p>
+
+      <div class="diagram">
+        <div class="svgwrap card">
+          <h4>Ray diagram — convex lens (object beyond 2f)</h4>
+          <svg viewBox="0 0 460 200" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="460" height="200" fill="#fbfeff"/>
+            <line x1="230" y1="0" x2="230" y2="200" stroke="#cfe9ff" stroke-width="2"/>
+            <line x1="60" y1="150" x2="230" y2="80" stroke="#1e90ff" stroke-width="2"/>
+            <line x1="60" y1="150" x2="230" y2="150" stroke="#1e90ff" stroke-width="2" stroke-dasharray="6"/>
+            <line x1="230" y1="80" x2="410" y2="40" stroke="#1e90ff" stroke-width="2"/>
+            <text x="40" y="160" font-size="12">Object</text>
+            <text x="400" y="48" font-size="12">Image</text>
+            <text x="240" y="110" font-size="12">Lens</text>
+          </svg>
+        </div>
+
+        <div class="svgwrap card">
+          <h4>Concave lens (diverging)</h4>
+          <svg viewBox="0 0 460 200" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="460" height="200" fill="#fffaf6"/>
+            <line x1="230" y1="0" x2="230" y2="200" stroke="#ddd"/>
+            <line x1="60" y1="140" x2="230" y2="100" stroke="#1e90ff" stroke-width="2"/>
+            <line x1="230" y1="100" x2="410" y2="70" stroke="#1e90ff" stroke-width="2" stroke-dasharray="6"/>
+            <text x="40" y="150" font-size="12">Object</text>
+            <text x="380" y="80" font-size="12">Virtual Image (upright)</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="example">
+        <strong>Worked example — lens:</strong>
+        <p>A convex lens of focal length 20 cm forms an image 30 cm from the lens. Find the object distance.</p>
+        <p><em>Solution:</em> <code>1/f = 1/v - 1/u</code> → <code>1/20 = 1/30 - 1/u</code> → <code>1/u = 1/30 - 1/20 = (2-3)/60 = -1/60</code> → <code>u = -60 cm</code>. The negative sign indicates object is on the usual side (use consistent convention) — magnitude 60 cm.
+        </p>
+      </div>
+    </section>
+
+    <section id="dispersion" class="card">
+      <h2>Dispersion and Colours</h2>
+      <p>Dispersion occurs because refractive index varies with wavelength. White light splits into colours (Violet to Red) when it passes through a prism — violet refracts most, red least.</p>
+      <p><strong>Rainbow:</strong> sunlight refracted and internally reflected in raindrops; each colour emerges at a slightly different angle producing spectrum.</p>
+      <h3>Newton's experiment</h3>
+      <p>Newton showed white light is made of colours using a prism and recombination using a second prism.</p>
+    </section>
+
+    <section id="wave-particle" class="card">
+      <h2>Wave and Particle Models of Light</h2>
+      <p>Two historical models explain different phenomena:</p>
+      <ul>
+        <li><strong>Wave model:</strong> explains interference, diffraction and polarization (light as transverse wave).</li>
+        <li><strong>Particle (photon) model:</strong> explains photoelectric effect — light behaves as packets of energy <code>E = hν</code> where <code>h</code> is Planck's constant and <code>ν</code> is frequency.</li>
+      </ul>
+      <p class="example"><strong>Photoelectric effect (advanced):</strong> electrons are emitted from metal only if incident light frequency is above a threshold. This cannot be explained by classical wave theory.</p>
+    </section>
+
+    <section id="optical-instruments" class="card">
+      <h2>Optical Instruments</h2>
+      <ul>
+        <li><strong>Human eye</strong> — lens system focusing image on retina; accommodation to focus at different distances.</li>
+        <li><strong>Microscope</strong> — uses objective + eyepiece to achieve large magnification. Total magnification ≈ product of objective and eyepiece magnifications.</li>
+        <li><strong>Telescope</strong> — for distant objects; refracting telescope uses objective lens & eyepiece; magnification = focal length of objective / focal length of eyepiece.</li>
+      </ul>
+    </section>
+
+    <section id="human-eye" class="card">
+      <h2>Human Eye and Vision</h2>
+      <p>Parts: cornea, pupil, lens, retina, optic nerve. The eye focuses light on retina; brain interprets signals as vision.</p>
+      <h3>Defects of vision and correction</h3>
+      <ul>
+        <li><strong>Myopia (short-sightedness):</strong> image forms before retina — corrected using concave (diverging) lenses.</li>
+        <li><strong>Hypermetropia (long-sightedness):</strong> image forms beyond retina — corrected by convex (converging) lenses.</li>
+        <li><strong>Presbyopia:</strong> loss of accommodation with age — corrected with reading glasses.</li>
+      </ul>
+      <p class="example">Lens power required: If near point is 80 cm but normal near point is 25 cm, the corrective lens power P (in dioptres) for comfortable reading at 25 cm can be estimated by using lens formula and thin-lens approximation.</p>
+    </section>
+
+    <section id="advanced-problems" class="card">
+      <h2>Advanced Problems & Worked Examples</h2>
+      <ol>
+        <li>
+          <strong>Problem 1 (Mirrors):</strong> An object 5 cm high stands 30 cm in front of a concave mirror of radius 20 cm. Find the image position and height.
+          <details>
+            <summary>Solution</summary>
+            <p>Here R = 20 cm → f = R/2 = 10 cm. Use mirror formula <code>1/f = 1/v + 1/u</code>. With <code>u = -30 cm</code> (object in front), <code>1/10 = 1/v + 1/(-30)</code> → <code>1/v = 1/10 + 1/30 = 4/30</code> → <code>v = 7.5 cm</code>. Magnification <code>m = v/u = 7.5/(-30) = -0.25</code> → image height = -0.25 * 5 = -1.25 cm (negative indicates inverted). Final: image 1.25 cm tall, inverted, 7.5 cm in front of mirror.</p>
+          </details>
+        </li>
+
+        <li>
+          <strong>Problem 2 (Lens power):</strong> A person has near point at 50 cm. What power of converging lens is needed to enable reading at 25 cm?
+          <details>
+            <summary>Solution</summary>
+            <p>We want virtual image at 25 cm when object at 25 cm? More precisely, lens should form image of object placed at 25 cm at 50 cm (near point) so that the unaided eye can see it. Using lens formula <code>1/f = 1/v - 1/u</code>: take <code>v = -50 cm</code> (virtual image behind lens), <code>u = -25 cm</code>. Then <code>1/f = -1/50 - (-1/25) = -1/50 + 1/25 = 1/50</code> → <code>f = 50 cm</code> → P = 1/0.5 = +2 D.</p>
+          </details>
+        </li>
+
+        <li>
+          <strong>Problem 3 (Refraction):</strong> Light from air enters glass (n=1.5) at an angle of 30° to normal. Find angle in glass.
+          <details>
+            <summary>Solution</summary>
+            <p>Using Snell's law: <code>n1 sin θ1 = n2 sin θ2</code>. Air n1≈1, sinθ2 = sin30°/1.5 = 0.5/1.5 = 1/3 → θ2 = arcsin(1/3) ≈ 19.47°.</p>
+          </details>
+        </li>
+
+      </ol>
+    </section>
+
+    <section id="experiments" class="card">
+      <h2>Simple Experiments & Projects</h2>
+      <ol>
+        <li><strong>Build a pinhole camera:</strong> Use a shoebox, a small hole and tracing paper to form inverted images — demonstrates rectilinear propagation.</li>
+        <li><strong>Measure focal length of a convex lens:</strong> Use distant object (window), form real image on screen, measure distance ≈ focal length.</li>
+        <li><strong>Prism spectrum:</strong> Use a triangular glass or plastic prism to split white light into spectrum and measure angular separation of colours.</li>
+        <li><strong>Critical angle & TIR (fibre optics demo):</strong> Use a semicircular glass block and laser pointer to show total internal reflection and guiding of light.</li>
+      </ol>
+    </section>
+
+    <section id="exercises" class="card">
+      <h2>Exercises — Test your understanding</h2>
+      <ol>
+        <li>Define refraction and state Snell's law.</li>
+        <li>A lens of focal length 15 cm forms an image 60 cm from lens. Where is object placed? (Show steps)</li>
+        <li>Explain why the sky appears blue but sunsets are red (short answer with scattering explanation).</li>
+        <li>Draw ray diagrams showing image formation by (a) concave mirror with object beyond C, (b) convex lens with object between f and 2f.</li>
+        <li>Calculate the power of lens required to correct myopia if far point is 1.5 m (assume correction places virtual image at infinity when object at 1.5 m).</li>
+      </ol>
+
+      <h3>Answers (brief)</h3>
+      <ol>
+        <li>Snell's law: <code>n1 sin θ1 = n2 sin θ2</code>.</li>
+        <li>Use thin lens formula: <code>1/f = 1/v - 1/u</code>. Substitute <code>f=15, v=60</code> → <code>1/15 = 1/60 - 1/u</code> → <code>1/u = 1/60 - 1/15 = (1-4)/60 = -3/60</code> → <code>u = -20 cm</code> (object 20 cm from lens).</li>
+        <li>Rayleigh scattering: shorter wavelengths (blue) scatter more by air molecules; at sunset sunlight travels longer path so short wavelengths are scattered away and red reaches observer.</li>
+        <li>Diagrams — draw using standard ray rules (parallel → focus, focus → parallel, through center → straight).
+        </li>
+        <li>For myopia correction to produce image at infinity from object at 1.5 m, required lens focal length <code>f = -1.5 m</code> (negative for diverging lens) → power <code>P = -0.667 D</code> (approx).</li>
+      </ol>
+    </section>
+
+    <footer class="card">
+      <strong>Notes for teachers:</strong> You can extract sections to make worksheets, MCQs, or short practical tasks. Encourage drawing neat ray diagrams and using sign conventions consistently.
+      <p style="margin-top:10px"><a class="btn" href="#" onclick="alert('This is a static HTML file — save/download to use offline.')">Save / Print</a></p>
+      <p style="margin-top:8px; color:var(--muted)">If you want the same content translated to Telugu, converted to a printable PDF, or split into class-wise modules (6,7,8,9,10) with assessment papers, tell me and I will prepare them.</p>
+    </footer>
+  </main>
+</body>
+</html>
